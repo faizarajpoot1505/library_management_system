@@ -1,0 +1,7 @@
+<h2>Issue Book</h2>
+
+<form method ="post">
+    {% csrf_token %}
+    {{ form.as_p }}<br>
+    <button type="submit">Issue</button>
+</form>

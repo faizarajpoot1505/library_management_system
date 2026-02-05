@@ -1,0 +1,14 @@
+<h2>My Issued Books</h2>
+<ul>
+{% for record in records %}
+    <li>
+        <h3>{{ record.book.title }}</h3>
+        Due: {{ record.due_date }}<br>
+        Fine" {{ record.fine }} Rs<br>
+        <a href="/return/{{ record.id }}/">Return</a>
+    </li><br>
+{% empty %}
+    <li>No books issued</li>
+{% endfor %}
+</ul>
+<a href="/issue/"><button>Back to Issue page</button></a>
